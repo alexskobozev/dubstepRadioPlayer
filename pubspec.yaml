@@ -44,7 +44,7 @@ dependencies:
   just_audio: ^0.10.0
   # Foreground service, MediaSession, system notification, audio focus,
   # media-button intents on Android (R2).
-  audio_service: ^0.18.17
+  audio_service: ^0.18.19
   # AudioAttributes / AVAudioSession / becoming-noisy stream (R5).
   audio_session: ^0.2.0
   # Persist the listener's bitrate selection (R7).
