@@ -16,7 +16,9 @@ val keystoreProperties = Properties().apply {
 
 android {
     namespace = "com.wishnewjam.dubstepfm"
-    compileSdk = flutter.compileSdkVersion
+    // Pinned ahead of flutter.compileSdkVersion (still 36 on Flutter 3.44.9) so
+    // we compile against Android 17 / API 37, the latest stable platform.
+    compileSdk = 37
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
@@ -30,7 +32,9 @@ android {
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion
-        targetSdk = flutter.targetSdkVersion
+        // Pinned ahead of flutter.targetSdkVersion (still 36) to satisfy Play's
+        // latest target-API requirement.
+        targetSdk = 37
         versionCode = flutter.versionCode
         versionName = flutter.versionName
 
