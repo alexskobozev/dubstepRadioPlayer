@@ -43,7 +43,7 @@ jobs:
           private-key: ${{ secrets.APP_PRIVATE_KEY }}
 
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           # Use the App token so the push + release are attributed to the App
           # and the downstream "on: release" workflow is allowed to trigger.
