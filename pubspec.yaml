@@ -41,7 +41,7 @@ dependencies:
   firebase_analytics: ^11.3.3
 
   # Live MP3 streaming + ICY metadata (R1).
-  just_audio: ^0.10.0
+  just_audio: ^0.10.6
   # Foreground service, MediaSession, system notification, audio focus,
   # media-button intents on Android (R2).
   audio_service: ^0.18.17
